@@ -128,7 +128,7 @@ cd swiggy-sales-analysis
 
 2. Install required packages
 ```bash
-pip install -r requirements.txt
+pip install pandas numpy matplotlib seaborn jupyter
 ```
 
 3. Launch Jupyter Notebook
